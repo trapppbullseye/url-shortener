@@ -1,0 +1,8 @@
+[project]
+name = "url-shortener"
+version = "1.0.0"
+description = "url-shortener"
+requires-python = ">=3.9"
+
+[tool.ruff]
+line-length = 100
